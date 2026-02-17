@@ -1,5 +1,3 @@
 # wezterm-config-file
-# wezterm-config-file
-# wezterm-config-file
-# wezterm-config-file
-# wezterm-config-file
+
+dark purple theme 
